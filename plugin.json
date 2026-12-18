@@ -1,0 +1,17 @@
+{
+  "name": "hpe-ad-content-approval-health",
+  "displayName": "Xin Giấy xác nhận nội dung quảng cáo mỹ phẩm, TPCN và dịch vụ khám chữa bệnh",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hpe-ad-content-approval-health",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Xin Giấy xác nhận nội dung quảng cáo mỹ phẩm, TPCN và dịch vụ khám chữa bệnh - kịch bản, ấn phẩm và hồ sơ xin Giấy xác nhận nội dung quảng cáo cho mỹ phẩm | AI Skill Y tế & Giáo dục",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hpe-ad-content-approval-health cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hpe-ad-content-approval-health"
+  ]
+}
